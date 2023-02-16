@@ -1,0 +1,8 @@
+- [Home](https://github.com/MadLadSquad/YouyinWeb/wiki/Home)
+- Contributor content
+  - Localization
+  - Adding additional writing systems
+- Developer content
+  - Running locally
+  - Deploying a default instance to a server
+  - Customizing your custom instance
