@@ -3,6 +3,5 @@
   - Localization
   - Adding additional writing systems
 - Developer content
-  - [Local development](https://github.com/MadLadSquad/YouyinWeb/wiki/Running-locally-for-development)
-  - Deploying a default instance to a server
-  - Customizing your custom instance
+  - [Local development and deployment](https://github.com/MadLadSquad/YouyinWeb/wiki/Running-locally-for-development)
+  - [Customizing your custom instance]()
