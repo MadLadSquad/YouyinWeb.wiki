@@ -29,6 +29,7 @@ var MAIN_PAGE_TOP_PADDING = 10;
 
 // ---------------------------------- CONSTANT BLOCK END ----------------------------------
 ```
-do keep in mind that messing with the grading settings may lead to some logical breakages in the application. Setting the grading level above
-4 in particular will simply increase the upper points limit but not change functionality in any way. Lowering it will disable advanced levels.
+do keep in mind that messing with the grading settings may lead to some logical breakages in the application. 
+Setting the grading level above 4 in particular will simply increase the upper points limit but not change 
+functionality in any way. Lowering it will disable advanced levels.
 
