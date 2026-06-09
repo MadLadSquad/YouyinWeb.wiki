@@ -1,4 +1,4 @@
-You can customize your instance by modifying the constants under the constant block in `index.js`. The code looks like this:
+You can customise your instance by modifying the constants under the constant block in `index.js`. The code looks like this:
 ```js
 // ------------------- CONSTANT BLOCK EDIT IF RUNNING ON A CUSTOM SYSTEM ------------------
 window.MAX_KNOWLEDGE_LEVEL = 4;
@@ -27,7 +27,7 @@ window.SECOND_UNIX = 1000;
 window.CHARACTER_FETCH_URL = "https://cdn.jsdelivr.net/gh/MadLadSquad/hanzi-writer-data-youyin/data/";
 // ---------------------------------- CONSTANT BLOCK END ----------------------------------
 ```
-Do keep in mind, that messing with the grading settings may lead to some logical breakages in the application. 
-Setting the grading level above 4, in particular, will simply increase the upper points limit but not change 
+Do keep in mind that messing with the grading settings may lead to some logical breakages in the application.
+Setting the grading level above 4, in particular, will simply increase the upper points limit but not change
 functionality in any way. Lowering it will disable advanced levels.
 
