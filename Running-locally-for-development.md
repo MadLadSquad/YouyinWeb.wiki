@@ -1,6 +1,6 @@
 ## Hosting the front-end
 The site uses the [UVKBuildTool](https://github.com/MadLadSquad/UVKBuildTool) to have static components.
-To set up your project initially, run the `install.sh` script. After that, you can run the `run.sh` script to host
+To set up your project initially, run the `install.sh` script (which will automatically initialize and update the necessary Git submodules). After that, you can run the `run.sh` script to host
 your project locally.
 
 To build the UVKBuildTool, you're going to need the following:

@@ -1,4 +1,4 @@
-You can customise your instance by modifying the constants under the constant block in `index.js`. The code looks like this:
+You can customize your instance by modifying the constants under the constant block in `index.js`. The code looks like this:
 ```js
 // ------------------- CONSTANT BLOCK EDIT IF RUNNING ON A CUSTOM SYSTEM ------------------
 window.MAX_KNOWLEDGE_LEVEL = 4;
